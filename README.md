@@ -1,4 +1,4 @@
-# 柚子厨重置Clash Verge版本
+# Clash Verge重制版
 
 **Windows x64 · 莉莉子版 2.5.10**　[下载便携版 ZIP](https://github.com/med1cago/Yuzu-Clash-Verge-Reset/releases/latest/download/Clash-Verge-Reset-2.5.10-windows-x64.zip) · [版本与校验信息](https://github.com/med1cago/Yuzu-Clash-Verge-Reset/releases/latest)
 
