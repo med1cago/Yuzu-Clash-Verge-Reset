@@ -31,7 +31,7 @@
 
 发布包包含配乐和交互语音。开发仓库忽略的本地配乐和捏脸音频未单独上传，直接从源码构建时相应声音可能缺失。
 
-本仓库提供开发提交 `65b1284` 的发布源码快照。Windows 上安装 Rust、MSVC、Node.js 与 pnpm，按上游项目说明准备内核和资源后，在仓库根目录依次执行：
+本仓库提供开发提交 `bbf407a` 的发布源码快照。Windows 上安装 Rust、MSVC、Node.js 与 pnpm，按上游项目说明准备内核和资源后，在仓库根目录依次执行：
 
 ```powershell
 pnpm install --frozen-lockfile
