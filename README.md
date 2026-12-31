@@ -1,6 +1,6 @@
-# 重置Clash Verge版本
+# 柚子厨重置Clash Verge版本
 
-**Windows x64 · 莉莉子版 2.5.10**　[下载便携版 ZIP](https://github.com/med1cago/Clash-Verge-Reset/releases/latest/download/Clash-Verge-Reset-2.5.10-windows-x64.zip) · [版本与校验信息](https://github.com/med1cago/Clash-Verge-Reset/releases/latest)
+**Windows x64 · 莉莉子版 2.5.10**　[下载便携版 ZIP](https://github.com/med1cago/Yuzu-Clash-Verge-Reset/releases/latest/download/Clash-Verge-Reset-2.5.10-windows-x64.zip) · [版本与校验信息](https://github.com/med1cago/Yuzu-Clash-Verge-Reset/releases/latest)
 
 这是基于 [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) 的非官方改版。第一次用代理，可以跟莉莉子做一遍交互练习。已经有配置，可以直接导入，右键点她查看当前线路和上下行速率。
 
@@ -28,6 +28,8 @@
 规则模式跟踪可解析的默认 MATCH 出口。专属四节点推荐仅在匹配预设东京配置时出现。其他订阅可使用通用功能。可以在「设置 → 网络提醒」关闭提醒。
 
 ## 构建和许可
+
+发布包包含配乐和交互语音。开发仓库忽略的本地配乐和捏脸音频未单独上传，直接从源码构建时相应声音可能缺失。
 
 本仓库提供开发提交 `65b1284` 的发布源码快照。Windows 上安装 Rust、MSVC、Node.js 与 pnpm，按上游项目说明准备内核和资源后，在仓库根目录依次执行：
 
