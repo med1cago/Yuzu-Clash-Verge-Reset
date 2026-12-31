@@ -1,0 +1,32 @@
+.ririko .rg-choices {
+  position: absolute;
+  inset: 36px 0 calc(10 * var(--rg-font));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(8px, 2vh, 22px);
+  pointer-events: auto;
+  backdrop-filter: blur(5px);
+  mask-image: linear-gradient(transparent,#000 12%,#000 88%,transparent);
+  button {
+    width: min(64vw, 26em);
+    padding: .65em 1em;
+    border-radius: 3em;
+    border: 2px solid white;
+    background: linear-gradient(100deg,#fff3e0,#fffefb 33%,#fffefb 67%,#ffebf1);
+    box-shadow: inset 0 0 0 1px #f3b3ae, 0 4px 14px #56203b33;
+    color: #663448;
+    font: 500 var(--rg-font)/1.4 "Noto Sans SC","Microsoft YaHei",sans-serif;
+    cursor: pointer;
+    transition: transform .16s;
+    &::before, &::after { content: "◆"; font-size: .6em; line-height: 2.3; color: #ec9884; }
+    &::before { float: left; }
+    &::after { float: right; }
+    &:hover, &:focus-visible {
+      transform: scale(1.035);
+      background: #fff1d9;
+      outline: 2px solid #f29498;
+    }
+  }
+}

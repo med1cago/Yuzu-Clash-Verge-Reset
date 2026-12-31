@@ -1,0 +1,95 @@
+{
+  "page": {
+    "modes": {
+      "rule": "Regra",
+      "global": "Global",
+      "direct": "Direto"
+    },
+    "provider": {
+      "title": "Provedor de proxy",
+      "actions": {
+        "updateAll": "Atualizar tudo",
+        "update": "Atualizar"
+      }
+    },
+    "rules": {
+      "title": "Regras de proxy",
+      "select": "Selecionar regras"
+    },
+    "labels": {
+      "proxyCount": "Quantidade de proxies",
+      "delayCheckReset": "Teste de latência para cancelar a fixação",
+      "nodeCount": "{{count}} nós"
+    },
+    "tooltips": {
+      "delayCheckUrl": "URL do teste de latência",
+      "showBasic": "Proxy básico",
+      "showDetail": "Proxy detalhado"
+    },
+    "placeholders": {
+      "delayCheckUrl": "URL do teste de latência"
+    },
+    "empty": {
+      "noAvailableGroups": "Nenhum grupo de proxy disponível",
+      "noProxies": "Nenhum proxy",
+      "noSubscriptions": {
+        "title": "Nenhuma assinatura importada",
+        "description": "Não há nada para exibir na página Proxies. Vá para Perfis para importar e ativar uma assinatura."
+      },
+      "inactiveSubscription": {
+        "title": "Nenhuma assinatura ativa",
+        "description": "Foram encontradas assinaturas, mas nenhuma está ativa. Vá para Perfis e selecione uma para ativar."
+      },
+      "coreUnavailable": {
+        "title": "Núcleo temporariamente indisponível",
+        "description": "Não foi possível obter as informações de proxy do núcleo. Tente reiniciá-lo. Se o problema persistir, abra a pasta de logs e verifique os logs do núcleo."
+      },
+      "noProxyInfo": {
+        "title": "Nenhuma informação de proxy disponível",
+        "description": "Não há grupos de proxy nem nós para exibir. Verifique se a assinatura ativa contém grupos e nós de proxy válidos, ou reinicie o núcleo e revise os logs."
+      },
+      "actions": {
+        "openProfiles": "Ir para Perfis",
+        "restartCore": "Reiniciar núcleo",
+        "openLogs": "Abrir pasta de logs"
+      }
+    },
+    "messages": {
+      "directMode": "Modo direto"
+    },
+    "title": {
+      "default": "Grupos de proxy"
+    }
+  },
+  "feedback": {
+    "warnings": {
+      "invalidTestUrl": "A URL de teste deve começar com http:// ou https://"
+    },
+    "notifications": {
+      "provider": {
+        "updateSuccess": "{{name}} atualizado com sucesso",
+        "updateFailed": "Falha ao atualizar {{name}}: {{message}}",
+        "genericError": "Falha na atualização: {{message}}",
+        "none": "Nenhum provedor disponível para atualizar",
+        "allUpdated": "Todos os provedores atualizados com sucesso"
+      }
+    }
+  },
+  "components": {
+    "enums": {
+      "strategies": {
+        "select": "Selecionar proxy manualmente",
+        "url-test": "Selecionar proxy com base na latência do teste de URL",
+        "fallback": "Alternar para outro proxy em caso de erro",
+        "load-balance": "Distribuir proxies com balanceamento de carga",
+        "relay": "Passar pela cadeia de proxy definida"
+      },
+      "policies": {
+        "DIRECT": "Os dados saem diretamente (DIRECT)",
+        "REJECT": "Intercepta as requisições (REJECT)",
+        "REJECT-DROP": "Descarta as requisições (REJECT-DROP)",
+        "PASS": "Ignora esta regra quando houver correspondência (PASS)"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "identifier": "ririko-peek",
+  "description": "Transient Windows desktop portrait for the manual settings preview",
+  "platforms": ["windows"],
+  "windows": ["ririko-peek"],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "core:event:allow-emit",
+    "core:window:allow-cursor-position",
+    "core:window:allow-monitor-from-point",
+    "core:window:allow-current-monitor",
+    "core:window:allow-set-position",
+    "core:window:allow-destroy"
+  ]
+}

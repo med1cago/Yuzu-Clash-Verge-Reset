@@ -1,0 +1,682 @@
+[
+  {
+    "id": "intro.sleep",
+    "portrait": "B_2798",
+    "route": "/",
+    "target": null,
+    "action": null,
+    "text": "……再五分钟。就五分钟……"
+  },
+  {
+    "id": "intro.awake",
+    "portrait": "B_2794",
+    "route": "/",
+    "target": null,
+    "action": null,
+    "text": "……嗯？已经打开了？"
+  },
+  {
+    "id": "intro.name",
+    "portrait": "B_2791",
+    "route": "/",
+    "target": null,
+    "action": null,
+    "text": "早啊，我是二见原莉莉子。今天我陪你把 Clash Verge 用起来。"
+  },
+  {
+    "id": "intro.job",
+    "portrait": "B_2806",
+    "route": "/",
+    "target": null,
+    "action": null,
+    "text": "啊哈哈……醒了醒了。刚才那句「再五分钟」，就当没听见吧。"
+  },
+  {
+    "id": "intro.look",
+    "portrait": "B_2817",
+    "route": "/",
+    "target": null,
+    "action": null,
+    "text": "右下角那个小圆圈，看见了吗？"
+  },
+  {
+    "id": "intro.lemon",
+    "portrait": "B_2804",
+    "route": "/",
+    "target": null,
+    "action": null,
+    "text": "是片柠檬哦。点一下页面，或者按空格，就能接着听。要是我请你动手，就照着提示来。"
+  },
+  {
+    "id": "intro.deal",
+    "portrait": "B_2803",
+    "route": "/",
+    "target": null,
+    "action": null,
+    "text": "我准备了一份练习订阅。放心，待会儿你怎么点，都不会改掉原来的网络设置。"
+  },
+  {
+    "id": "purpose.example",
+    "portrait": "A_2954",
+    "route": "/",
+    "target": null,
+    "action": null,
+    "text": "你有没有碰到过这种事？明明连着网，有些网页一下就开了，有些却一直在转圈。"
+  },
+  {
+    "id": "purpose.route",
+    "portrait": "B_2793",
+    "route": "/",
+    "target": "home.mode",
+    "action": null,
+    "text": "有些网站可以直接访问，有些要经过代理。Verge 能按规则帮你选。"
+  },
+  {
+    "id": "purpose.node",
+    "portrait": "B_2822",
+    "route": "/",
+    "target": null,
+    "action": null,
+    "text": "中间帮你转发请求的那台服务器，咱们叫它「节点」。"
+  },
+  {
+    "id": "purpose.config",
+    "portrait": "B_2790",
+    "route": "/",
+    "target": null,
+    "action": null,
+    "text": "节点有哪些、访问哪些网站时要用它，得看你选的配置。先来导入一份吧。"
+  },
+  {
+    "id": "profiles.open",
+    "portrait": "B_2791",
+    "route": "/",
+    "target": "nav:/profile",
+    "action": "点击左侧「订阅」",
+    "text": "看到左边的「订阅」了吗？点一下，咱们从这儿开始。"
+  },
+  {
+    "id": "profiles.link",
+    "portrait": "B_2819",
+    "route": "/profile",
+    "target": "profiles.url",
+    "action": "点「粘贴」填入练习链接",
+    "text": "点一下输入框右边的小剪贴板，我把练习链接放进去。"
+  },
+  {
+    "id": "profiles.privacy",
+    "portrait": "A_2967",
+    "route": "/profile",
+    "target": "profiles.field",
+    "action": null,
+    "text": "换成你自己的订阅链接，截图时可要遮好。别人拿到链接，也可能用上你的订阅。"
+  },
+  {
+    "id": "profiles.import",
+    "portrait": "B_2791",
+    "route": "/profile",
+    "target": "profiles.import",
+    "action": "点击「导入」生成练习卡片",
+    "text": "链接填好了。点「导入」。"
+  },
+  {
+    "id": "profiles.select",
+    "portrait": "B_2793",
+    "route": "/profile",
+    "target": "profiles.cards",
+    "action": "选中「练习订阅」",
+    "text": "看到下面那张「练习订阅」了吗？点一下，选中它。"
+  },
+  {
+    "id": "profiles.update",
+    "portrait": "B_2825",
+    "route": "/profile",
+    "target": "profiles.updateAll",
+    "action": "点击「更新所有订阅」",
+    "text": "点一下右上角的刷新图标。平时用它可以一次更新所有订阅。"
+  },
+  {
+    "id": "profiles.tease",
+    "portrait": "A_2976",
+    "route": "/profile",
+    "target": null,
+    "action": null,
+    "text": "下次订阅有变化，像刚才那样刷新就好，不用再粘一次链接。"
+  },
+  {
+    "id": "proxies.open",
+    "portrait": "B_2791",
+    "route": "/profile",
+    "target": "nav:/proxies",
+    "action": "点击左侧「代理」",
+    "text": "接下来挑个节点。点左边的「代理」。"
+  },
+  {
+    "id": "proxies.mode",
+    "portrait": "B_2791",
+    "route": "/proxies",
+    "target": "proxies.mode",
+    "action": null,
+    "text": "先看右上角。这里选的是怎么用代理。"
+  },
+  {
+    "id": "proxies.rule",
+    "portrait": "B_2793",
+    "route": "/proxies",
+    "target": "proxies.rule",
+    "action": null,
+    "text": "平时用「规则」就好。哪些网站直连，哪些走代理，按配置里的规则来。"
+  },
+  {
+    "id": "proxies.global",
+    "portrait": "B_2793",
+    "route": "/proxies",
+    "target": "proxies.global",
+    "action": null,
+    "text": "选「全局」，Verge 收到的请求就统一交给全局代理组处理。"
+  },
+  {
+    "id": "proxies.direct",
+    "portrait": "B_2817",
+    "route": "/proxies",
+    "target": "proxies.direct",
+    "action": null,
+    "text": "选了「直连」，就不会用到代理节点。要是换了节点也没变化，记得回来看看这里。"
+  },
+  {
+    "id": "proxies.empty",
+    "portrait": "A_2958",
+    "route": "/proxies",
+    "target": "proxies.groups",
+    "action": null,
+    "text": "如果这儿空空的，就回「订阅」检查一下，看看有没有选中一份带节点的配置。"
+  },
+  {
+    "id": "proxies.group",
+    "portrait": "B_2817",
+    "route": "/proxies",
+    "target": "proxies.groups",
+    "action": "展开「节点选择」",
+    "text": "点开「节点选择」，看看里面有哪些节点。"
+  },
+  {
+    "id": "proxies.delay",
+    "portrait": "B_2790",
+    "route": "/proxies",
+    "target": "proxies.delay",
+    "action": "点击东京旁的毫秒数重测",
+    "text": "点「东京 01」同一行最右侧的数字，重新测测延迟。"
+  },
+  {
+    "id": "proxies.latency",
+    "portrait": "B_2794",
+    "route": "/proxies",
+    "target": "proxies.delay",
+    "action": null,
+    "text": "这次是 28 毫秒。数字越小，回应越快。至于下载有多快，待会儿另测。"
+  },
+  {
+    "id": "proxies.pick",
+    "portrait": "B_2792",
+    "route": "/proxies",
+    "target": "proxies.node",
+    "action": "点击「东京 01」这一行",
+    "text": "点「东京 01」这一行选中它。最右侧的数字只用来测速。"
+  },
+  {
+    "id": "proxies.picked",
+    "portrait": "B_2825",
+    "route": "/proxies",
+    "target": "proxies.node",
+    "action": null,
+    "text": "名字旁边打勾了，这才算选上。要是遇到超时，就换个有回应的试试。"
+  },
+  {
+    "id": "home.open",
+    "portrait": "B_2791",
+    "route": "/proxies",
+    "target": "nav:/",
+    "action": "点击左侧「首页」",
+    "text": "选好了，浏览器怎么用上它呢？点左边的「首页」。"
+  },
+  {
+    "id": "home.switch",
+    "portrait": "B_2793",
+    "route": "/",
+    "target": "home.systemProxy",
+    "action": "选择「系统代理」标签",
+    "text": "先点「系统代理」。咱们用练习开关试四种组合，不会动你现在的连接。"
+  },
+  {
+    "id": "home.enable",
+    "portrait": "B_2819",
+    "route": "/",
+    "target": "home.systemSwitch",
+    "action": "打开系统代理（练习）",
+    "text": "两个都关，Verge 就不会通过这两种方式自动接管流量。先打开系统代理试试。"
+  },
+  {
+    "id": "home.browser",
+    "portrait": "B_2791",
+    "route": "/",
+    "target": "home.systemSwitch",
+    "action": null,
+    "text": "只开系统代理。跟随系统设置的应用，比如常用浏览器，就能按设置走代理了。"
+  },
+  {
+    "id": "home.problem",
+    "portrait": "A_2958",
+    "route": "/",
+    "target": "home.tun",
+    "action": "选择「虚拟网卡模式」标签",
+    "text": "碰到不理系统代理的应用怎么办？点「虚拟网卡模式」，也就是 TUN。"
+  },
+  {
+    "id": "home.tun",
+    "portrait": "B_2790",
+    "route": "/",
+    "target": "home.tunSwitch",
+    "action": "打开虚拟网卡模式（练习）",
+    "text": "切换标签不会关掉系统代理。现在把 TUN 也打开，看看两个一起开会怎样。"
+  },
+  {
+    "id": "home.both",
+    "portrait": "B_2791",
+    "route": "/",
+    "target": "home.systemProxy",
+    "action": "切回「系统代理」标签",
+    "text": "两个都开了。系统代理照常工作，TUN 还能接管其他经过虚拟网卡的流量。点回「系统代理」看看。"
+  },
+  {
+    "id": "home.disableSystem",
+    "portrait": "B_2819",
+    "route": "/",
+    "target": "home.systemSwitch",
+    "action": "关闭系统代理（练习）",
+    "text": "看，系统代理还开着。双开时托盘优先显示 TUN。现在只关掉系统代理。"
+  },
+  {
+    "id": "home.tunOnly",
+    "portrait": "B_2793",
+    "route": "/",
+    "target": "home.tun",
+    "action": "查看「虚拟网卡模式」",
+    "text": "现在只开了 TUN。不跟随系统代理的应用，只要流量经过虚拟网卡，Verge 也能接管。点回「虚拟网卡模式」。"
+  },
+  {
+    "id": "home.service",
+    "portrait": "B_2824",
+    "route": "/",
+    "target": "home.tunSwitch",
+    "action": null,
+    "text": "接管后走节点还是直连，还要看代理模式和规则。平时系统代理够用，就只开它。"
+  },
+  {
+    "id": "connections.open",
+    "portrait": "B_2827",
+    "route": "/",
+    "target": "nav:/connections",
+    "action": "点击左侧「连接」",
+    "text": "怎么知道刚才选的节点用上了没？点左边的「连接」，咱们查一条记录。"
+  },
+  {
+    "id": "connections.host",
+    "portrait": "B_2827",
+    "route": "/connections",
+    "target": "connections.host",
+    "action": null,
+    "text": "这里列的是还没断开的连接。比如这条，浏览器正在访问 docs.example。"
+  },
+  {
+    "id": "connections.history",
+    "portrait": "B_2825",
+    "route": "/connections",
+    "target": "connections.tabs",
+    "action": "切到「已关闭」",
+    "text": "刚打开过的网页，转眼就找不到了？试试点「已关闭」。"
+  },
+  {
+    "id": "connections.record",
+    "portrait": "B_2791",
+    "route": "/connections",
+    "target": "connections.row",
+    "action": "点开 live.example 记录",
+    "text": "点开 live.example 这条记录，看看它走的是哪条路。"
+  },
+  {
+    "id": "connections.chain",
+    "portrait": "B_2793",
+    "route": "/connections",
+    "target": "connections.detail",
+    "action": null,
+    "text": "看「链路」，末尾是「东京 01」。往下一行看，「规则」里还写着它匹配到了什么。"
+  },
+  {
+    "id": "connections.direct",
+    "portrait": "B_2805",
+    "route": "/connections",
+    "target": "connections.detail",
+    "action": null,
+    "text": "再看刚才那条 docs.example。链路里写的是 DIRECT，意思是直连。节点还选着呢，别担心。"
+  },
+  {
+    "id": "connections.rules",
+    "portrait": "B_2804",
+    "route": "/connections",
+    "target": "nav:/rules",
+    "action": "点击左侧「规则」",
+    "text": "同一个浏览器，为什么这两次走的路不一样？点左边的「规则」。"
+  },
+  {
+    "id": "connections.order",
+    "portrait": "A_2955",
+    "route": "/rules",
+    "target": "rules.list",
+    "action": null,
+    "text": "从上往下看。遇到第一条匹配的规则，就按它来，后面的不用再找了。"
+  },
+  {
+    "id": "connections.search",
+    "portrait": "B_2790",
+    "route": "/rules",
+    "target": "rules.search",
+    "action": "输入 live 并按回车或点「搜索」",
+    "text": "在搜索框里输入 live，按回车或点「搜索」。"
+  },
+  {
+    "id": "connections.match",
+    "portrait": "A_2954",
+    "route": "/rules",
+    "target": "rules.list",
+    "action": null,
+    "text": "找到了。live.example 交给「节点选择」这个组，而你在组里选的是「东京 01」。"
+  },
+  {
+    "id": "connections.providers",
+    "portrait": "B_2793",
+    "route": "/rules",
+    "target": "rules.providers",
+    "action": "打开「规则集合」",
+    "text": "有时搜不到域名，因为一条规则可以引用一整份列表。点开「规则集合」看看。"
+  },
+  {
+    "id": "connections.update",
+    "portrait": "B_2791",
+    "route": "/rules",
+    "target": "rules.update",
+    "action": null,
+    "text": "要更新某一份集合，就点它旁边的刷新图标。今天看看位置就好。"
+  },
+  {
+    "id": "speed.open",
+    "portrait": "B_2794",
+    "route": "/rules",
+    "target": "nav:/speed",
+    "action": "点击左侧「测速」",
+    "text": "还记得刚才的 28 毫秒吗？那是延迟。想知道下载有多快，点左边的「测速」。"
+  },
+  {
+    "id": "speed.choice",
+    "portrait": "B_2819",
+    "route": "/speed",
+    "target": "speed.route",
+    "action": "选择「国际代理」",
+    "text": "「国内直连」测的是直连速度。咱们要看代理线路，点「国际代理」。"
+  },
+  {
+    "id": "speed.standard",
+    "portrait": "B_2817",
+    "route": "/speed",
+    "target": "speed.standard",
+    "action": null,
+    "text": "「标准测速」会跑三轮。把每轮的平均速度排个序，取中间那个值。"
+  },
+  {
+    "id": "speed.cost",
+    "portrait": "A_2959",
+    "route": "/speed",
+    "target": "speed.saver",
+    "action": "切换到「省流测速」",
+    "text": "要是连着手机热点……先等等，正式测速会消耗流量。点「省流测速」看看。"
+  },
+  {
+    "id": "speed.budget",
+    "portrait": "B_2793",
+    "route": "/speed",
+    "target": "speed.budget",
+    "action": "输入 20 并按回车或点「确认」",
+    "text": "手动填 20，再按回车或点「确认」。这样一轮最多下载 20 MB。这次练习不会真的下载。"
+  },
+  {
+    "id": "speed.start",
+    "portrait": "B_2791",
+    "route": "/speed",
+    "target": "speed.start",
+    "action": "点击「开始测速」演练",
+    "text": "点「开始测速」。平时测到一半先别换节点，不然就说不清测的是哪条线路了。"
+  },
+  {
+    "id": "speed.stop",
+    "portrait": "B_2825",
+    "route": "/speed",
+    "target": "speed.stop",
+    "action": "点击「停止测速」",
+    "text": "想停的时候，还是原来这个位置。点「停止测速」。"
+  },
+  {
+    "id": "speed.joke",
+    "portrait": "B_2804",
+    "route": "/speed",
+    "target": null,
+    "action": null,
+    "text": "停下来了。啊哈哈，我用手机热点的时候，最先找的就是这个按钮。"
+  },
+  {
+    "id": "settings.open",
+    "portrait": "B_2817",
+    "route": "/speed",
+    "target": "nav:/settings",
+    "action": "点击左侧「设置」",
+    "text": "最后，点左边的「设置」。有个选项我还挺羡慕的。"
+  },
+  {
+    "id": "settings.start",
+    "portrait": "B_2792",
+    "route": "/settings",
+    "target": "settings.autoLaunch",
+    "action": null,
+    "text": "「开机自启」。电脑一开，Verge 就自己起来了。……一次闹钟都不用定。"
+  },
+  {
+    "id": "settings.silent",
+    "portrait": "A_2975",
+    "route": "/settings",
+    "target": "settings.silentStart",
+    "action": null,
+    "text": "配上「静默启动」，它就会在后台运行，开机时不会弹出主窗口。"
+  },
+  {
+    "id": "diagnosis.run",
+    "portrait": "B_2790",
+    "route": "/settings",
+    "target": "diagnostic.run",
+    "action": "点击「一键诊断」",
+    "text": "咦，节点选好了，网页还是打不开？先别急着换。点「一键诊断」，这次看一份练习报告。"
+  },
+  {
+    "id": "diagnosis.route",
+    "portrait": "B_2793",
+    "route": "/settings",
+    "target": "diagnostic.route",
+    "action": null,
+    "text": "先看「本地网络」。有可用的 IPv4 路由，说明电脑知道从哪儿把请求发出去。"
+  },
+  {
+    "id": "diagnosis.dns",
+    "portrait": "A_2958",
+    "route": "/settings",
+    "target": "diagnostic.dns",
+    "action": null,
+    "text": "下一行是 DNS，它负责把域名查成 IP 地址。要是这里报错，先检查 DNS 设置。"
+  },
+  {
+    "id": "diagnosis.core",
+    "portrait": "B_2793",
+    "route": "/settings",
+    "target": "diagnostic.core",
+    "action": null,
+    "text": "「Mihomo 内核」有回应，说明本机的代理端口能用。至于能不能连出去，还得往下看。"
+  },
+  {
+    "id": "diagnosis.proxy",
+    "portrait": "B_2791",
+    "route": "/settings",
+    "target": "diagnostic.proxy",
+    "action": null,
+    "text": "「系统代理」这里写着「指向重制版」。如果显示的是其他地址，可能是别的程序在接手。"
+  },
+  {
+    "id": "diagnosis.tun",
+    "portrait": "B_2817",
+    "route": "/settings",
+    "target": "diagnostic.tun",
+    "action": null,
+    "text": "嗯？「TUN 未开启」也要修吗？啊哈哈，用系统代理就够的话，这行留着也没关系。"
+  },
+  {
+    "id": "diagnosis.line",
+    "portrait": "B_2793",
+    "route": "/settings",
+    "target": "diagnostic.line",
+    "action": null,
+    "text": "最后看「代理线路」。这条测试请求通过节点访问了 Cloudflare。换个网站，匹配的规则可能就不同了。"
+  },
+  {
+    "id": "trace.open",
+    "portrait": "B_2790",
+    "route": "/settings",
+    "target": "diagnostic.open",
+    "action": "点击「路由追踪」",
+    "text": "想看请求沿途经过了哪几站？点「路由追踪」。我准备了个例子，不会真的发探测包。"
+  },
+  {
+    "id": "trace.mode",
+    "portrait": "A_2954",
+    "route": "/settings",
+    "target": "diagnostic.mode",
+    "action": null,
+    "text": "这次用「国内追踪」，从物理网卡出发，只支持中国大陆目标。它跟刚才测的代理线路走的路可能不同。"
+  },
+  {
+    "id": "trace.start",
+    "portrait": "B_2791",
+    "route": "/settings",
+    "target": "diagnostic.start",
+    "action": "点击「开始追踪」",
+    "text": "平时这里可以填域名或 IP。我已经填了示例地址，点「开始追踪」吧。"
+  },
+  {
+    "id": "trace.hop",
+    "portrait": "B_2793",
+    "route": "/settings",
+    "target": "diagnostic.hop",
+    "action": null,
+    "text": "每一行叫一「跳」。右边三个数字，是电脑分别问了三次，等到回复各花了多少毫秒。"
+  },
+  {
+    "id": "trace.star",
+    "portrait": "B_2794",
+    "route": "/settings",
+    "target": "diagnostic.star",
+    "action": null,
+    "text": "哎？第二跳全是星号。……先别慌，只是这三次都没收到这一跳的回复。"
+  },
+  {
+    "id": "trace.end",
+    "portrait": "B_2825",
+    "route": "/settings",
+    "target": "diagnostic.end",
+    "action": null,
+    "text": "再往下看，目标地址回话了。所以中间有星号，也不能断定网络就断在了那里。"
+  },
+  {
+    "id": "trace.raw",
+    "portrait": "B_2790",
+    "route": "/settings",
+    "target": "diagnostic.raw",
+    "action": "点击「原始输出」",
+    "text": "点一下「原始输出」，刚才表格里的数据就是从这儿来的。"
+  },
+  {
+    "id": "trace.share",
+    "portrait": "A_2958",
+    "route": "/settings",
+    "target": "diagnostic.share",
+    "action": null,
+    "text": "要请别人帮忙看，可以复制结果或导出 TXT。发出去之前，记得遮住不想公开的地址哦。"
+  },
+  {
+    "id": "trace.close",
+    "portrait": "B_2791",
+    "route": "/settings",
+    "target": "diagnostic.close",
+    "action": "点击「关闭」",
+    "text": "好啦，点「关闭」回到设置。最后再挑个看着舒服的颜色吧。"
+  },
+  {
+    "id": "settings.theme",
+    "portrait": "B_2806",
+    "route": "/settings",
+    "target": "settings.theme",
+    "action": "点击「主题模式」按钮组",
+    "text": "找到「Verge 基础设置」里的「主题模式」，点一下那排按钮。"
+  },
+  {
+    "id": "settings.dark",
+    "portrait": "B_2804",
+    "route": "/settings",
+    "target": "settings.dark",
+    "action": "预览「深色」主题",
+    "text": "点「深色」试试。这里是预览，练习结束就会换回去。"
+  },
+  {
+    "id": "ending.recap",
+    "portrait": "A_2954",
+    "route": "/settings",
+    "target": null,
+    "action": null,
+    "text": "以后自己用，先导入订阅，选好配置和节点，再按需要打开系统代理。"
+  },
+  {
+    "id": "ending.reminder",
+    "portrait": "B_2829",
+    "route": "/settings",
+    "target": "settings.replay",
+    "action": null,
+    "text": "这里的「重置新手教程」，点一下就能从头再来。只会重置教程进度，配置都还在哦。"
+  },
+  {
+    "id": "ending.invite",
+    "portrait": "B_2791h",
+    "route": "/settings",
+    "target": null,
+    "action": null,
+    "text": "等你点了「完成」，下次启动我就不自己跑出来了。说到做到。"
+  },
+  {
+    "id": "ending.finish",
+    "portrait": "B_2820",
+    "route": "/settings",
+    "target": "settings.replay",
+    "action": null,
+    "text": "好啦，该教的都教完啦。以后有不明白的地方，记得来设置里找我哦。"
+  },
+  {
+    "id": "ending.sleep",
+    "portrait": "B_2798",
+    "route": "/settings",
+    "target": null,
+    "action": null,
+    "text": "那么……我可以回去睡个回笼觉了吧？啊哈哈……"
+  }
+]

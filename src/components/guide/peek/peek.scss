@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  user-select: none;
+}
+button {
+  position: absolute;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+#girl {
+  right: 1px;
+  bottom: 0;
+  width: 236px;
+  height: 236px;
+  transform: translateY(100%);
+  img {
+    width: 100%;
+    transform: scaleX(-1);
+    filter: drop-shadow(0 1px 4px #39142942);
+  }
+}
+#bubble {
+  left: 23px;
+  bottom: 123px;
+  width: 176px;
+  padding: 0 10px;
+  height: 80px;
+  white-space: pre-line;
+  font: 600 16px/24px "Microsoft YaHei UI", sans-serif;
+  color: #582c44;
+  background: #fffcf8;
+  border: 2px solid #edacc0;
+  border-radius: 22px;
+  filter: drop-shadow(0 3px 6px #36183238);
+  opacity: 0;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: -10px auto auto -7px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: repeating-conic-gradient(from 9deg, white 0 9deg, #ffda58 9deg 45deg);
+    border: 2px solid white;
+    box-shadow: 0 0 0 2px #ffb634, 0 0 0 4px white;
+  }
+  &::after {
+    content: "";
+    position: absolute;
+    right: -12px;
+    top: 42px;
+    width: 17px;
+    height: 14px;
+    background: inherit;
+    border-bottom: inherit;
+    border-right: inherit;
+    border-bottom-right-radius: 4px;
+    transform: skewX(40deg) rotate(-14deg);
+  }
+}
+.enter #girl { animation: peek 2.95s ease-in-out forwards; }
+.enter #bubble { animation: greet .28s 2.73s ease-out both; }
+.leave #girl { animation: retreat .52s ease-in forwards; }
+.leave #bubble { animation: greet .2s ease-in reverse both; }
+@keyframes peek {
+  0% { transform: translateY(100%); }
+  18%, 28% { transform: translateY(81%); }
+  46%, 70% { transform: translateY(51%); }
+  91% { transform: translateY(-5px); }
+  100% { transform: translateY(0); }
+}
+@keyframes greet {
+  from { opacity: 0; transform: translateY(9px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes retreat {
+  from { transform: translateY(0); }
+  to { transform: translateY(100%); }
+}
+.holiday #bubble {
+  height: auto;
+  min-height: 80px;
+  padding: 12px 10px;
+  font-size: 15px;
+  text-wrap: balance;
+}
+.side {
+  #girl {
+    right: -84px;
+    bottom: 41px;
+    transform: translateX(100%);
+    img {
+      transform: rotate(-56deg) scaleX(-1);
+    }
+  }
+  #bubble {
+    left: 18px;
+    bottom: 103px;
+    width: 233px;
+    height: auto;
+    min-height: 96px;
+    padding: 12px 14px;
+    font: 600 15px/23px "Microsoft YaHei UI", sans-serif;
+    overflow-wrap: anywhere;
+  }
+  .enter #girl { animation: peek-side 1s ease-in-out forwards; }
+  .enter #bubble { animation-delay: .88s; }
+  .leave #girl { animation: retreat-side .48s ease-in forwards; }
+}
+@keyframes retreat-side {
+  from { transform: translateX(0); }
+  to { transform: translateX(100%); }
+}
+@keyframes peek-side {
+  0% { transform: translateX(100%); }
+  35%, 48% { transform: translateX(58%); }
+  86% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .enter #girl, .enter #bubble, .leave #girl, .leave #bubble {
+    animation-duration: 1ms !important;
+    animation-delay: 0s !important;
+  }
+}
